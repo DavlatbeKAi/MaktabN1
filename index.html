@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaktabN1.uz - Raqamli Ta'lim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigatsiya menyusi -->
+    <header>
+        <div class="logo">MaktabN1.uz</div>
+        <nav>
+            <a href="#">Odob-axloq qoidalari</a>
+            <a href="https://www.youtube.com/results?search_query=english+lessons" target="_blank">Darslar</a>
+            <a href="#">Qo'llanmalar</a>
+        </nav>
+        <div class="author">Bu sayt Sharofov Davlatbek tomonidan yaratildi</div>
+    </header>
+
+    <!-- Asosiy Login Bo'limi -->
+    <section class="hero-section">
+        <div class="login-card">
+            <h2>Shaxsiy kabinetga kirish</h2>
+            <form>
+                <div class="input-field">
+                    <input type="text" placeholder="Foydalanuvchi nomi" required>
+                </div>
+                <div class="input-field">
+                    <input type="password" placeholder="Parol" required>
+                </div>
+                <button type="submit" class="neon-btn">KIRISH</button>
+            </form>
+            <p class="forget-pass">Parolni unutdingizmi? <a href="#">Tiklash</a></p>
+        </div>
+    </section>
+
+    <!-- Videodarsliklar bo'limi -->
+    <section class="content-section">
+        <h1 class="title">Videodarsliklar kutubxonasi</h1>
+        <p class="subtitle">O'zingizga kerakli sinfni tanlang</p>
+        
+        <div class="class-grid">
+            <!-- 1-11 sinf tugmalari -->
+            <script>
+                for(let i=1; i<=11; i++) {
+                    document.write(`<div class="class-box"><h3>${i}</h3><p>sinf</p></div>`);
+                }
+            </script>
+        </div>
+        
+        <button class="neon-btn wide-btn">Qo'shimcha fanlar video darslari</button>
+    </section>
+
+    <!-- Sayt haqida -->
+    <section class="about-section">
+        <div class="about-content">
+            <h2>MaktabN1 nima?</h2>
+            <p><strong>MaktabN1.uz</strong> - xalqaro standartlarga javob beruvchi ilg‘or raqamli ta’lim texnologiyasi bo‘lib, maktab o‘quvchilari uchun sifatli uzluksiz masofaviy ta’lim taqdim etilishini ta’minlaydi. Platformada o‘qituvchi va ota-onalar uchun ham o‘quvchilarning o‘zlashtirish darajasini nazorat qilib borish imkoniyatlari taqdim etiladi.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MaktabN1.uz. Muallif: Sharofov Davlatbek</p>
+    </footer>
+
+</body>
+</html>
